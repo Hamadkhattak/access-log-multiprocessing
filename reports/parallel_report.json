@@ -1,0 +1,287 @@
+{
+  "busiest_clients": [
+    {
+      "client": "10.15.195.108",
+      "requests": 48832
+    },
+    {
+      "client": "10.8.184.196",
+      "requests": 27990
+    },
+    {
+      "client": "10.22.191.200",
+      "requests": 20398
+    },
+    {
+      "client": "10.13.5.214",
+      "requests": 16085
+    },
+    {
+      "client": "10.16.216.220",
+      "requests": 13560
+    },
+    {
+      "client": "10.3.108.4",
+      "requests": 11646
+    },
+    {
+      "client": "10.27.46.24",
+      "requests": 10394
+    },
+    {
+      "client": "10.6.79.243",
+      "requests": 9150
+    },
+    {
+      "client": "10.16.128.222",
+      "requests": 8401
+    },
+    {
+      "client": "10.9.247.139",
+      "requests": 7783
+    }
+  ],
+  "errors_per_hour": [
+    {
+      "error_rate_percent": 4.59,
+      "errors": 538,
+      "hour": 0,
+      "requests": 11713
+    },
+    {
+      "error_rate_percent": 4.3,
+      "errors": 252,
+      "hour": 1,
+      "requests": 5860
+    },
+    {
+      "error_rate_percent": 4.12,
+      "errors": 241,
+      "hour": 2,
+      "requests": 5849
+    },
+    {
+      "error_rate_percent": 4.26,
+      "errors": 249,
+      "hour": 3,
+      "requests": 5850
+    },
+    {
+      "error_rate_percent": 4.33,
+      "errors": 254,
+      "hour": 4,
+      "requests": 5861
+    },
+    {
+      "error_rate_percent": 4.51,
+      "errors": 528,
+      "hour": 5,
+      "requests": 11699
+    },
+    {
+      "error_rate_percent": 4.56,
+      "errors": 1068,
+      "hour": 6,
+      "requests": 23399
+    },
+    {
+      "error_rate_percent": 4.25,
+      "errors": 1743,
+      "hour": 7,
+      "requests": 40968
+    },
+    {
+      "error_rate_percent": 4.16,
+      "errors": 2432,
+      "hour": 8,
+      "requests": 58511
+    },
+    {
+      "error_rate_percent": 4.32,
+      "errors": 3033,
+      "hour": 9,
+      "requests": 70260
+    },
+    {
+      "error_rate_percent": 7.29,
+      "errors": 5550,
+      "hour": 10,
+      "requests": 76093
+    },
+    {
+      "error_rate_percent": 7.28,
+      "errors": 5538,
+      "hour": 11,
+      "requests": 76070
+    },
+    {
+      "error_rate_percent": 7.34,
+      "errors": 5157,
+      "hour": 12,
+      "requests": 70268
+    },
+    {
+      "error_rate_percent": 7.19,
+      "errors": 5049,
+      "hour": 13,
+      "requests": 70223
+    },
+    {
+      "error_rate_percent": 4.22,
+      "errors": 2718,
+      "hour": 14,
+      "requests": 64372
+    },
+    {
+      "error_rate_percent": 4.33,
+      "errors": 2531,
+      "hour": 15,
+      "requests": 58496
+    },
+    {
+      "error_rate_percent": 4.29,
+      "errors": 2262,
+      "hour": 16,
+      "requests": 52686
+    },
+    {
+      "error_rate_percent": 4.3,
+      "errors": 2012,
+      "hour": 17,
+      "requests": 46828
+    },
+    {
+      "error_rate_percent": 4.44,
+      "errors": 2078,
+      "hour": 18,
+      "requests": 46799
+    },
+    {
+      "error_rate_percent": 4.43,
+      "errors": 2331,
+      "hour": 19,
+      "requests": 52658
+    },
+    {
+      "error_rate_percent": 4.34,
+      "errors": 2287,
+      "hour": 20,
+      "requests": 52698
+    },
+    {
+      "error_rate_percent": 4.36,
+      "errors": 1787,
+      "hour": 21,
+      "requests": 40972
+    },
+    {
+      "error_rate_percent": 4.43,
+      "errors": 1294,
+      "hour": 22,
+      "requests": 29223
+    },
+    {
+      "error_rate_percent": 4.4,
+      "errors": 773,
+      "hour": 23,
+      "requests": 17573
+    }
+  ],
+  "malformed_lines": 5071,
+  "slowest_endpoints": [
+    {
+      "avg_ms": 904.14,
+      "page": "/api/report",
+      "requests": 5542
+    },
+    {
+      "avg_ms": 418.14,
+      "page": "/results/transcript",
+      "requests": 11031
+    },
+    {
+      "avg_ms": 379.75,
+      "page": "/library/search",
+      "requests": 20372
+    },
+    {
+      "avg_ms": 309.12,
+      "page": "/fees/challan",
+      "requests": 13064
+    },
+    {
+      "avg_ms": 257.29,
+      "page": "/admissions/apply",
+      "requests": 9317
+    },
+    {
+      "avg_ms": 210.08,
+      "page": "/api/grades",
+      "requests": 26354
+    },
+    {
+      "avg_ms": 179.67,
+      "page": "/api/attendance",
+      "requests": 23892
+    },
+    {
+      "avg_ms": 159.31,
+      "page": "/results",
+      "requests": 28131
+    },
+    {
+      "avg_ms": 89.36,
+      "page": "/dashboard",
+      "requests": 64986
+    },
+    {
+      "avg_ms": 79.8,
+      "page": "/fees",
+      "requests": 18590
+    }
+  ],
+  "top_pages": [
+    {
+      "page": "/",
+      "requests": 111100
+    },
+    {
+      "page": "/static/style.css",
+      "requests": 83723
+    },
+    {
+      "page": "/static/app.js",
+      "requests": 79052
+    },
+    {
+      "page": "/static/logo.png",
+      "requests": 74202
+    },
+    {
+      "page": "/dashboard",
+      "requests": 64986
+    },
+    {
+      "page": "/login",
+      "requests": 55962
+    },
+    {
+      "page": "/favicon.ico",
+      "requests": 51489
+    },
+    {
+      "page": "/courses",
+      "requests": 46655
+    },
+    {
+      "page": "/timetable",
+      "requests": 41856
+    },
+    {
+      "page": "/api/notifications",
+      "requests": 36927
+    }
+  ],
+  "total_lines": 1000000,
+  "valid_lines": 994929
+}

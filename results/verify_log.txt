@@ -1,0 +1,45 @@
+Correctness check  2026-12-13 22:17
+
+== generated log, 20,000 lines  (1,111,304 bytes)
+   PASS  serial counts 20,000 lines; newline count says 20,000
+   PASS  malformed lines 124; generator damaged 124
+   PASS  1 processes map            chunk       997 B (1115 chunks) == serial
+   PASS  2 processes map            chunk       997 B (1115 chunks) == serial
+   PASS  3 processes map            chunk       997 B (1115 chunks) == serial
+   PASS  4 processes map            chunk       997 B (1115 chunks) == serial
+   PASS  8 processes map            chunk       997 B (1115 chunks) == serial
+   PASS  4 processes map            chunk       100 B (11113 chunks) == serial
+   PASS  4 processes map            chunk     4,096 B (272 chunks) == serial
+   PASS  4 processes map            chunk    65,536 B (17 chunks) == serial
+   PASS  4 processes map            chunk 10,000,000 B (1 chunks) == serial
+   PASS  4 processes imap_unordered chunk     3,000 B (371 chunks) == serial
+   PASS  4 processes map_async      chunk     3,000 B (371 chunks) == serial
+   PASS  4 threads   map            chunk     3,000 B (371 chunks) == serial
+== awkward file: empty lines, 5 KB line, garbage, no final newline  (6,935 bytes)
+   PASS  serial counts 44 lines; newline count says 44
+   PASS  malformed lines 3; generator damaged 3
+   PASS  2 processes map            chunk        50 B (38 chunks) == serial
+   PASS  3 processes imap_unordered chunk       333 B (7 chunks) == serial
+   PASS  8 processes map            chunk     1,000 B (3 chunks) == serial
+   PASS  4 processes map_async      chunk     7,000 B (1 chunks) == serial
+== Windows line endings (CRLF)  (1,920 bytes)
+   PASS  serial counts 40 lines; newline count says 40
+   PASS  malformed lines 0; generator damaged 0
+   PASS  3 processes map            chunk       200 B (10 chunks) == serial
+   PASS  4 processes imap_unordered chunk       128 B (15 chunks) == serial
+== empty file  (0 bytes)
+   PASS  serial counts 0 lines; newline count says 0
+   PASS  malformed lines 0; generator damaged 0
+   PASS  4 processes map            chunk     1,000 B (0 chunks) == serial
+== the checker catches mistakes
+   PASS  naive split (lines cut in half) is detected: it finds 21,093 lines and 2,265 malformed instead of 20,000 and 124
+   PASS  a log made with another seed gives a different report
+== main log data/access.log  (55,609,490 bytes)
+   PASS  serial counts 1,000,000 lines; newline count says 1,000,000
+   PASS  2 processes map            chunk 4,194,304 B (14 chunks) == serial
+   PASS  4 processes map            chunk 4,194,304 B (14 chunks) == serial
+   PASS  8 processes imap_unordered chunk 1,048,576 B (54 chunks) == serial
+   PASS  4 processes map_async      chunk 16,777,216 B (4 chunks) == serial
+   PASS  4 threads   map            chunk 4,194,304 B (14 chunks) == serial
+
+Summary: 35 passed, 0 failed

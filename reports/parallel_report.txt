@@ -1,0 +1,64 @@
+Lines: 1,000,000 total, 994,929 valid, 5,071 malformed (skipped)
+
+Top pages:
+    111,100  /
+     83,723  /static/style.css
+     79,052  /static/app.js
+     74,202  /static/logo.png
+     64,986  /dashboard
+     55,962  /login
+     51,489  /favicon.ico
+     46,655  /courses
+     41,856  /timetable
+     36,927  /api/notifications
+
+Busiest clients:
+     48,832  10.15.195.108
+     27,990  10.8.184.196
+     20,398  10.22.191.200
+     16,085  10.13.5.214
+     13,560  10.16.216.220
+     11,646  10.3.108.4
+     10,394  10.27.46.24
+      9,150  10.6.79.243
+      8,401  10.16.128.222
+      7,783  10.9.247.139
+
+Errors per hour (status >= 400):
+  hour   requests   errors   rate
+     0     11,713      538   4.59%
+     1      5,860      252   4.30%
+     2      5,849      241   4.12%
+     3      5,850      249   4.26%
+     4      5,861      254   4.33%
+     5     11,699      528   4.51%
+     6     23,399    1,068   4.56%
+     7     40,968    1,743   4.25%
+     8     58,511    2,432   4.16%
+     9     70,260    3,033   4.32%
+    10     76,093    5,550   7.29%
+    11     76,070    5,538   7.28%
+    12     70,268    5,157   7.34%
+    13     70,223    5,049   7.19%
+    14     64,372    2,718   4.22%
+    15     58,496    2,531   4.33%
+    16     52,686    2,262   4.29%
+    17     46,828    2,012   4.30%
+    18     46,799    2,078   4.44%
+    19     52,658    2,331   4.43%
+    20     52,698    2,287   4.34%
+    21     40,972    1,787   4.36%
+    22     29,223    1,294   4.43%
+    23     17,573      773   4.40%
+
+Slowest endpoints (average response time):
+    904.14 ms  /api/report  (5,542 requests)
+    418.14 ms  /results/transcript  (11,031 requests)
+    379.75 ms  /library/search  (20,372 requests)
+    309.12 ms  /fees/challan  (13,064 requests)
+    257.29 ms  /admissions/apply  (9,317 requests)
+    210.08 ms  /api/grades  (26,354 requests)
+    179.67 ms  /api/attendance  (23,892 requests)
+    159.31 ms  /results  (28,131 requests)
+     89.36 ms  /dashboard  (64,986 requests)
+     79.80 ms  /fees  (18,590 requests)

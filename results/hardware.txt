@@ -1,0 +1,7 @@
+CPU model      : 13th Gen Intel(R) Core(TM) i5-1345U
+Physical cores : 10
+Logical CPUs   : 12
+RAM            : 15.7 GiB
+OS             : Windows-11-10.0.26200-SP0
+Python         : 3.14.4
+Repetitions    : 5 (median reported)

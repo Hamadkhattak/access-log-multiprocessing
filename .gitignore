@@ -1,0 +1,3 @@
+# big generated logs: recreate with  python generate_logs.py  (seed 334)
+data/
+__pycache__/
